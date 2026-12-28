@@ -33,7 +33,7 @@ a:hover{
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 8px 22px;
+  gap: 8px 32px;
   margin: 0;
   padding: 14px 0;
   list-style: none;
